@@ -4,6 +4,10 @@ _From the site_:
     > As part of the strategic plan to end homelessness in Pierce County and to design a “best practice” model to serve homeless households, Associated Ministries, in partnership with Catholic Community Services, Greater Lakes Mental Health Care and Comprehensive Life Resources, has contracted with Pierce County to provide coordinated entry for homeless households.
     > As part of Coordinated Entry, a Coordinated Entry Specialist will work one-on-one with individuals to enable stability. Services will include, but are not limited to, referrals to housing programs or independent housing and assistance/referrals in securing benefits. For rental assistance please call 211.
 
+## Habitat for Humanity
+_From the site_:
+    > Habitat’s path to homeownership is an important and in-depth process, requiring hard work, time and dedication. But this helps to ensure the long-term success of Habitat homeowners.
++ [How to apply](https://www.habitat.org/housing-help/apply)
 
 ## [Project Homeless Connect](http://www.pchomelessconnect.org/) 253-591-5070 
 
