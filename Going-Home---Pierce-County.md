@@ -9,6 +9,11 @@ _From the site_:
     > Habitat’s path to homeownership is an important and in-depth process, requiring hard work, time and dedication. But this helps to ensure the long-term success of Habitat homeowners.
 + [How to apply](https://www.habitat.org/housing-help/apply)
 
+## Department of Veteran's Affairs
+_Veterans Homes_:
+    > The Washington State Department of Veterans Affairs serves veterans in three Veterans Homes, where veterans are treated with the dignity and respect they deserve in settings that provide a sense of belonging unique to veterans.
+Call the admissions team at 1-877-838-7787 to arrange for a tour.
+
 ## [Project Homeless Connect](http://www.pchomelessconnect.org/) 253-591-5070 
 
 ## Catholic Community Services
