@@ -1,29 +1,12 @@
 # Pierce County
-
 **Dial 2-1-1 from any phone in Washington and you will be connected to a comprehensive information and referral service for housing and other needs. You can also visit [2-1-1 on the web](www.win211.org).** (Support for other states soon.)
 
-# [Housing](Going-Home---Pierce-County)
-- - -
-# [CRISIS RESOURCES](crisis)
+## [Housing](Going-Home---Pierce-County)
+## [CRISIS RESOURCES](crisis)
 _For emergency dial 911, or from cell phone 112_  
+## [CASE MANAGEMENT](case-management)  
 - - -
-# [CASE MANAGEMENT](case-management)  
-- - -
-## [Offenders Employment Resources](http://www.wa.gov/esd/oes/)
-+ Bates Technical College (Tacoma) 253-680-7240  
-+ Clover Park Technical College (Lakewood) 253-583-8947  
-+ Department of Corrections (DOC - Tacoma) 253-680-2698  
-+ [DSHS Division Of Vocational Rehabilitation](http://www.dshs.wa.gov/dvr/):  
-    + [Puyallup](http://www.dshs.wa.gov/dvr/ContactUs/puyallup.aspx) 253-445-7260 or 1-800-548-1406 Voice/TTY  
-    + [Tacoma](http://www.dshs.wa.gov/dvr/ContactUs/tacoma.aspx) 253-983-6500 or 1-800-548-1406 Voice/TTY  
-+ Goodwill Industries Tacoma 800-584-7980 or 253-272-5166  
-+ Pierce College Fort Steilacoom (Lakewood) 253-964-6364  
-+ Tacoma Community College 253-566-5188  
-+ Tacoma Community House 253-383-3951  
-+ Tacoma Housing Authority 253-284-9489  
-+ [Vadis](http://www.vadis.org/) (Sumner) 253-863-5173 x228  
-+ WorkSource Lakewood Affiliate 253-589-7119  
-+ WorkSource Pierce (Tacoma) 253-593-7300  
+## [Offenders Employment Resources](offender-employment)
 - - -
 # Human Services
 + [Pierce County Aging and Long Term Care](http://www.co.pierce.wa.us/pc/abtus/ourorg/altc/altc.htm) 253-798-7376  
