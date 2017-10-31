@@ -1,158 +1,163 @@
-# Homeless Human
-_ Services to get back home. _
+# Pierce County
 
-** Dial 2-1-1 from any phone in Washington and you will be connected to a comprehensive information and referral service for housing and other needs. You can also visit [2-1-1 on the web](www.win211.org). **
+**Dial 2-1-1 from any phone in Washington and you will be connected to a comprehensive information and referral service for housing and other needs. You can also visit [2-1-1 on the web](www.win211.org).** (Support for other states soon.)
 
-## CRISIS  
+# [Housing](Going-Home---Pierce-County)
+- - -
+# CRISIS RESOURCES
 _For emergency dial 911, or from cell phone 112_  
-[Crisis Line](https://www.optumhealthpiercersn.com) 1-800-576-7764 or 1-866-353-7180 TTD  
-[Crisis Text/SMS Line](https://crisistextline.org) Text HOME to 741741
-Domestic Violence Crisis Lines  
-- [City of Tacoma Domestic Violence Help Line](http://www.cityoftacoma.org/Page.aspx?nid=166) 1-800-764-2420 or 253-798-6050 TTD  
-- [DAWN (Domestic Abuse Women’s Network)](http://www.dawnonline.org/) 425-656-7867  
-- [Family Renewal Shelter](http://www.domesticviolencehelp.com) 253-475-9010  
-- [Pierce County Sheriff's Domestic Violence Line](http://www.tpchd.org/page.php?id=68) 253-798-6516  
-- [YWCA of Pierce County](http://www.ywcapiercecounty.org/ ) 253-383-2593  
-Emergency/Disaster Management  
-- _For emergency dial 911_  
-- Buckley 253-862-9059  
-- [Lakewood](http://police.cityoflakewood.us/index.php?option=com_content&view=article&id=49&Itemid=51) 1-800-525-0321  
-- [Pierce County](http://www.co.pierce.wa.us/pc/abtus/ourorg/dem/abtusdem.htm) 253-798-6595  
-- [Puyallup](http://www.cityofpuyallup.org/page.php?id=881) 253-770-3336  
-- [Tacoma](http://www.cityoftacoma.org/Page.aspx?nid=166) 253-404-3700  
-[Helping Hand House](http://www.helpinghandhouse.org/) 253-682-3401  
-[Sexual Assault Center of Pierce County](http://www.sexualassaultcenter.com) 1-800-756-7273 or 253-474-7273  
-[United Way of Pierce County Help Line](http://www.uwpc.org/FindHelp.htm) 1-877-211-WASH (9274) or 211  
-
-## CASE MANAGEMENT  
-[DSHS](http://www.dshs.wa.gov/) Community Services Offices (CSO) 1-877-501-2233  
-- Lakewood, 5712 Main Street SW, Lakewood 98499  
-- Pierce North, 1949 S State St, 1st Floor, Tacoma 98405  
-- Pierce South, 1301 E 72nd St, Tacoma, 98404  
-- Puyallup Valley, 201 West Main St, Puyallup, 98371  
-[DSHS Aging & Disabilities](http://www.aasa.dshs.wa.gov/) 1-800-442-5129  
-[DSHS Division of Developmental Disabilities](http://www.dshs.wa.gov/ddd/) 253-404-6500 or 1-800-248-0949  
-[DSHS Division Of Vocational Rehabilitation](http://www.dshs.wa.gov/dvr/):  
-- [Puyallup](http://www.dshs.wa.gov/dvr/ContactUs/puyallup.aspx) 253-445-7260 or 1-800-548-1406 Voice/TTY  
-- [Tacoma](http://www.dshs.wa.gov/dvr/ContactUs/tacoma.aspx) 253-983-6500 or 1-800-548-1406 Voice/TTY  
-**[Homeless Youth in School:](http://www.k12.wa.us/HomelessEd/pubdocs/HomelessLiaisonContactList.pdf)**  
-- [Bethel School District](http://www.bethelsd.org/family/homeless_assistance) 253-683-6017 or 253-683-6052  
-- [Carbonado School District](http://www.carbonado.k12.wa.us/) 360-829-0121  
-- [Chief Leschi Schools](http://http://www.leschischools.org/) 253-445-5006  
-- [Clover Park School District](http://www.cloverpark.k12.wa.us/Admin/HomelessAssistance.aspx) 253-583-5157  
-- [Dieringer School District](http://www.dieringer.wednet.edu/) 253-862-2357  
-- [Eatonville School District](http://www.eatonville.wednet.edu) 360-879-1087  
-- [Fife School District](http://district.fifeschools.com/) 253-517-1030  
-- [Franklin-Pierce School District](http://www.fp.k12.wa.us) 253-298-3021  
-- [Orting School District](http://www.orting.wednet.edu) 360-893-6500 ext 233 or 234  
-- [Peninsula School District](http://www.psd401.net/) 253-530-1081  
-- [Puyallup School District](http://www.puyallup.k12.wa.us) 253-840-8841  
-- [Steilacoom School District](http://www.steilacoom.k12.wa.us) 253-983-2506  
-- [Sumner School District](http://www.sumner.wednet.edu/forparents/pages/homeless.html) 253-891-6066 or 253-891-6362  
-- [Tacoma School District](http://www.tacoma.k12.wa.us) 253-571-1875  
-- [University Place School District](http://www.upsd.wednet.edu) 253-566-5645 ext 3335  
-- [White River School District](http://www.whiteriver.wednet.edu/) 360-829-3959  
-[Gateways for Youth and Families](http://www.gatewaysforyouth.org/) 253-383-4361  
-[Metropolitan Development Council (MDC)](http://www.mdc-tacoma.org/) (Homeless) 253-383-3921  
-[New Connections](http://www.nctacoma.org/) (Offender Re-entry) 253-617-1405  
++ [Crisis Line](https://www.optumhealthpiercersn.com) 1-800-576-7764 or 1-866-353-7180 TTD  
++ [Crisis Text/SMS Line](https://crisistextline.org) Text HOME to 741741
++ Domestic Violence Crisis Lines  
+    + [City of Tacoma Domestic Violence Help Line](http://www.cityoftacoma.org/Page.aspx?nid=166) 1-800-764-2420 or 253-798-6050 TTD  
+    + [DAWN (Domestic Abuse Women’s Network)](http://www.dawnonline.org/) 425-656-7867  
+    + [Family Renewal Shelter](http://www.domesticviolencehelp.com) 253-475-9010  
+    + [Pierce County Sheriff's Domestic Violence Line](http://www.tpchd.org/page.php?id=68) 253-798-6516  
+    + [YWCA of Pierce County](http://www.ywcapiercecounty.org/ ) 253-383-2593  
++ Emergency/Disaster Management  
+    - _For emergency dial 911_  
+    + Buckley 253-862-9059  
+    + [Lakewood](http://police.cityoflakewood.us/index.php?option=com_content&view=article&id=49&Itemid=51) 1-800-525-0321  
+    + [Pierce County](http://www.co.pierce.wa.us/pc/abtus/ourorg/dem/abtusdem.htm) 253-798-6595  
+    + [Puyallup](http://www.cityofpuyallup.org/page.php?id=881) 253-770-3336  
+    + [Tacoma](http://www.cityoftacoma.org/Page.aspx?nid=166) 253-404-3700  
++ [Helping Hand House](http://www.helpinghandhouse.org/) 253-682-3401  
++ [Sexual Assault Center of Pierce County](http://www.sexualassaultcenter.com) 1-800-756-7273 or 253-474-7273  
++ [United Way of Pierce County Help Line](http://www.uwpc.org/FindHelp.htm) 1-877-211-WASH (9274) or 211  
+---
+# CASE MANAGEMENT  
++ [DSHS](http://www.dshs.wa.gov/) Community Services Offices (CSO) 1-877-501-2233  
+    + Lakewood, 5712 Main Street SW, Lakewood 98499  
+    + Pierce North, 1949 S State St, 1st Floor, Tacoma 98405  
+    + Pierce South, 1301 E 72nd St, Tacoma, 98404  
+    + Puyallup Valley, 201 West Main St, Puyallup, 98371  
++ [DSHS Aging & Disabilities](http://www.aasa.dshs.wa.gov/) 1-800-442-5129  
++ [DSHS Division of Developmental Disabilities](http://www.dshs.wa.gov/ddd/) 253-404-6500 or 1-800-248-0949  
++ [DSHS Division Of Vocational Rehabilitation](http://www.dshs.wa.gov/dvr/):  
+    + [Puyallup](http://www.dshs.wa.gov/dvr/ContactUs/puyallup.aspx) 253-445-7260 or 1-800-548-1406 Voice/TTY  
+    + [Tacoma](http://www.dshs.wa.gov/dvr/ContactUs/tacoma.aspx) 253-983-6500 or 1-800-548-1406 Voice/TTY  
++ **[Homeless Youth in School:](http://www.k12.wa.us/HomelessEd/pubdocs/HomelessLiaisonContactList.pdf)**  
+    + [Bethel School District](http://www.bethelsd.org/family/homeless_assistance) 253-683-6017 or 253-683-6052  
+    + [Carbonado School District](http://www.carbonado.k12.wa.us/) 360-829-0121  
+    + [Chief Leschi Schools](http://http://www.leschischools.org/) 253-445-5006  
+    + [Clover Park School District](http://www.cloverpark.k12.wa.us/Admin/HomelessAssistance.aspx) 253-583-5157  
+    + [Dieringer School District](http://www.dieringer.wednet.edu/) 253-862-2357  
+    + [Eatonville School District](http://www.eatonville.wednet.edu) 360-879-1087  
+    + [Fife School District](http://district.fifeschools.com/) 253-517-1030  
+    + [Franklin-Pierce School District](http://www.fp.k12.wa.us) 253-298-3021  
+    + [Orting School District](http://www.orting.wednet.edu) 360-893-6500 ext 233 or 234  
+    + [Peninsula School District](http://www.psd401.net/) 253-530-1081  
+    + [Puyallup School District](http://www.puyallup.k12.wa.us) 253-840-8841  
+    + [Steilacoom School District](http://www.steilacoom.k12.wa.us) 253-983-2506  
+    + [Sumner School District](http://www.sumner.wednet.edu/forparents/pages/homeless.html) 253-891-6066 or 253-891-6362  
+    + [Tacoma School District](http://www.tacoma.k12.wa.us) 253-571-1875  
+    + [University Place School District](http://www.upsd.wednet.edu) 253-566-5645 ext 3335  
+    + [White River School District](http://www.whiteriver.wednet.edu/) 360-829-3959  
++ [Gateways for Youth and Families](http://www.gatewaysforyouth.org/) 253-383-4361  
++ [Metropolitan Development Council (MDC)](http://www.mdc-tacoma.org/) (Homeless) 253-383-3921  
++ [New Connections](http://www.nctacoma.org/) (Offender Re-entry) 253-617-1405  
+- - -
 ## [Offenders Employment Resources](http://www.wa.gov/esd/oes/)
-- Bates Technical College (Tacoma) 253-680-7240  
-- Clover Park Technical College (Lakewood) 253-583-8947  
-- Department of Corrections (DOC - Tacoma) 253-680-2698  
-- [DSHS Division Of Vocational Rehabilitation](http://www.dshs.wa.gov/dvr/):  
---- [Puyallup](http://www.dshs.wa.gov/dvr/ContactUs/puyallup.aspx) 253-445-7260 or 1-800-548-1406 Voice/TTY  
---- [Tacoma](http://www.dshs.wa.gov/dvr/ContactUs/tacoma.aspx) 253-983-6500 or 1-800-548-1406 Voice/TTY  
-- Goodwill Industries Tacoma 800-584-7980 or 253-272-5166  
-- Pierce College Fort Steilacoom (Lakewood) 253-964-6364  
-- Tacoma Community College 253-566-5188  
-- Tacoma Community House 253-383-3951  
-- Tacoma Housing Authority 253-284-9489  
-- [Vadis](http://www.vadis.org/) (Sumner) 253-863-5173 x228  
-- WorkSource Lakewood Affiliate 253-589-7119  
-- WorkSource Pierce (Tacoma) 253-593-7300  
-[Pierce County Aging and Long Term Care](http://www.co.pierce.wa.us/pc/abtus/ourorg/altc/altc.htm) 253-798-7376  
-Pierce County Human Services  
-- [Aging & Long Term Care](http://www.co.pierce.wa.us/pc/abtus/ourorg/altc/altc.htm) 253-798-7376  
-- [Developmental Disabilities](http://www.co.pierce.wa.us/pc/services/health/devdis/ddhusvc.htm) 253-798-6109 or 1-800-642-5769  
-[OptumHealth Pierce RSN](https://www.optumhealthpiercersn.com/) (mental illness) 253-292-4200 or 1-866-673-6256  
-[Pierce County AIDS Foundation](http://www.piercecountyaids.org) 253-383-2565  
-[Pierce County Community Action Program](http://www.co.pierce.wa.us/pc/Abtus/ourorg/comsvcs/CoAction/html/CommAction.htm) (Homeless case management) 253-798-7240  
-[Pierce County Veterans Bureau](http://www.co.pierce.wa.us/pc/abtus/ourorg/veterans/default.htm) 253-798-7449  
-[Project Homeless Connect](http://www.pchomelessconnect.org/) 253-591-5070  
-[Puyallup Tribe of Indians](http://www.puyallup-tribe.com)  
-- [Community/Family Services](http://www.puyallup-tribe.com/services/community-family-services-program/) (substance abuse) 253-573-7920  
-- [Energy and Crisis Assistance Program](http://www.puyallup-tribe.com/services/energy-and-crisis-assistance-program/) 253-573-7989  
-Salvation Army  
-- [Puyallup Valley Corps Community Center](http://www.salvationarmypuyallup.org/) 253-841-1491  
-- [Tacoma Corps Community Center](http://www1.usw.salvationarmy.org/usw/www_usw_tacoma.nsf) 253-572-8452  
-[Tacoma Community House](http://www.tacomacommunityhouse.org/) 253-383-3951  
-Transitional Housing, Operating & Rent assistance 253-798-6912  
-[Veterans Independent Enterprises](http://www.veteransworkshop.org/) 253-922-5650  
++ Bates Technical College (Tacoma) 253-680-7240  
++ Clover Park Technical College (Lakewood) 253-583-8947  
++ Department of Corrections (DOC - Tacoma) 253-680-2698  
++ [DSHS Division Of Vocational Rehabilitation](http://www.dshs.wa.gov/dvr/):  
+    + [Puyallup](http://www.dshs.wa.gov/dvr/ContactUs/puyallup.aspx) 253-445-7260 or 1-800-548-1406 Voice/TTY  
+    + [Tacoma](http://www.dshs.wa.gov/dvr/ContactUs/tacoma.aspx) 253-983-6500 or 1-800-548-1406 Voice/TTY  
++ Goodwill Industries Tacoma 800-584-7980 or 253-272-5166  
++ Pierce College Fort Steilacoom (Lakewood) 253-964-6364  
++ Tacoma Community College 253-566-5188  
++ Tacoma Community House 253-383-3951  
++ Tacoma Housing Authority 253-284-9489  
++ [Vadis](http://www.vadis.org/) (Sumner) 253-863-5173 x228  
++ WorkSource Lakewood Affiliate 253-589-7119  
++ WorkSource Pierce (Tacoma) 253-593-7300  
+- - -
+# Human Services
++ [Pierce County Aging and Long Term Care](http://www.co.pierce.wa.us/pc/abtus/ourorg/altc/altc.htm) 253-798-7376  
++ Pierce County Human Services  
+    + [Aging & Long Term Care](http://www.co.pierce.wa.us/pc/abtus/ourorg/altc/altc.htm) 253-798-7376  
+    + [Developmental Disabilities](http://www.co.pierce.wa.us/pc/services/health/devdis/ddhusvc.htm) 253-798-6109 or 1-800-642-5769  
++ [OptumHealth Pierce RSN](https://www.optumhealthpiercersn.com/) (mental illness) 253-292-4200 or 1-866-673-6256  
++ [Pierce County AIDS Foundation](http://www.piercecountyaids.org) 253-383-2565  
++ [Pierce County Community Action Program](http://www.co.pierce.wa.us/pc/Abtus/ourorg/comsvcs/CoAction/html/CommAction.htm) (Homeless case management) 253-798-7240  
++ [Pierce County Veterans Bureau](http://www.co.pierce.wa.us/pc/abtus/ourorg/veterans/default.htm) 253-798-7449  
++ [Project Homeless Connect](http://www.pchomelessconnect.org/) 253-591-5070  
++ [Puyallup Tribe of Indians](http://www.puyallup-tribe.com)  
+    + [Community/Family Services](http://www.puyallup-tribe.com/services/community-family-services-program/) (substance abuse) 253-573-7920  
+    + [Energy and Crisis Assistance Program](http://www.puyallup-tribe.com/services/energy-and-crisis-assistance-program/) 253-573-7989  
++ Salvation Army  
+    + [Puyallup Valley Corps Community Center](http://www.salvationarmypuyallup.org/) 253-841-1491  
+    + [Tacoma Corps Community Center](http://www1.usw.salvationarmy.org/usw/www_usw_tacoma.nsf) 253-572-8452  
++ [Tacoma Community House](http://www.tacomacommunityhouse.org/) 253-383-3951  
 
-## CHILD CARE OR RESPITE CARE
-[Ashley House](http://www.ashleyhousekids.com/) (respite & care for medically fragile children) 360-825-6525 or 253-925-9220  
-Child care resource & referral 253-591-2025  
-[Excelcare](http://www.excelcare.net/) (nanny service) 253-565-8252  
-[Tacoma Adult Day Health Center](http://www.multicare.org/home/tacoma-adult-day-2) 253-459-7222  
-Tacoma-Pierce County Child Care Referral & Resource Line 253-591-2025  
-United Cerebral Palsy Respitality Program (paid babysitter, hotel, dinner) 253-565-1463  
-[YMCA Child Care](http://www.ymcapkc.org/ymca-child-care/) 253-534-7840  
+# Transitional Housing, Operating & Rent assistance 253-798-6912  
++ [Veterans Independent Enterprises](http://www.veteransworkshop.org/) 253-922-5650  
 
-## CHILD DEVELOPMENT, SERVICES & PROGRAMS  
-Achieve Pediatric OT 253-973-1181  
-[Birth to Three Developmental Center](http://www.birthtothree.org) 253-874-5445  
-C.C. Manning & Associates (Speech & Hearing) 253-460-5088  
-[Center for Therapeutic Intervention](http://ctigigharbor.com/) - Gig Harbor 253-851-3874  
-Family Resource Coordinators (birth - 3yrs) 253-798-3790 or 1-800-642-5769  
-[Family Support Centers (Tacoma Pierce County Health Department)](http://www.tpchd.org/health-wellness-1/pregnancy-parenting/support-parents/)  
-- Bethel 253-683-6850  
-- Eastside 253-627-7368  
-- Hilltop 253-571-4933  
-- Key Peninsula 253-884-5433  
-- Lakewood 253-284-9060  
-- McKinley 253-571-2380  
-- Oakland-Madrona 253-798-4608  
-- Orting 360-893-8500 or 1-888-352-8905  
-- Parkland 253-798-6557  
-- Puyallup 253-845-9177  
-- Sumner 253-891-6535  
-- White River 360-829-5883  
-[Good Samaritan’s Children’s Therapy Unit](http://www.multicare.org/goodsam/childrens-therapy-unit) (Puyallup): 253-697-5200  
-[Harbor Children's Therapy (OT)](http://www.hctherapy.com/) 253-853-5155  
-[Mary Bridge Children’s Health Center](http://www.marybridge.org) 253-403-1400  
-Peninsula Pediatric Therapy 253-857-5437  
-Puget Sound Therapy Services 253-383-2423  
-[South Sound Outreach Services](http://www.southsoundoutreach.com/) 253-593-2111  
-Special Dietary Needs TACS 253-272-8289  
-St. Joseph's Speech & Language services 253-426-6763  
-Tacoma Speech-Language Clinic: 253-472-6454  
+# CHILD CARE OR RESPITE CARE
++ [Ashley House](http://www.ashleyhousekids.com/) (respite & care for medically fragile children) 360-825-6525 or 253-925-9220  
++ Child care resource & referral 253-591-2025  
++ [Excelcare](http://www.excelcare.net/) (nanny service) 253-565-8252  
++ [Tacoma Adult Day Health Center](http://www.multicare.org/home/tacoma-adult-day-2) 253-459-7222  
++ Tacoma-Pierce County Child Care Referral & Resource Line 253-591-2025  
++ United Cerebral Palsy Respitality Program (paid babysitter, hotel, dinner) 253-565-1463  
++ [YMCA Child Care](http://www.ymcapkc.org/ymca-child-care/) 253-534-7840  
 
-## CLOTHING, FURNITURE & HOUSEWARES
-Asbury Methodist Urban Ministries 253-472-4239  
-[Bikers Against Statewide Hunger (BASH)](https://www.facebook.com/BASH) 253-531-9600  
-[Care Net Parenting](http://carenetps.org/) (diapers, formula, low cost clothing, parenting classes):  
-- Puyallup 253-770-8697  
-- Tacoma 253-383-6073  
-Eatonville Family Agency 360-832-6805  
-God’s Closet (Puyallup) 253-845-1639  
-Got Jesus Ministries 253-232-9988  
-Lion of Judah Evangelistic Center (appointment only) 253-779-2449  
-[Nativity House](http://www.nativityhouse.org/) 253-272-5266  
-[New Jerusalem Feed and Clothing Bank](http://newjerusalemcogic.com/index.php?nid=89836&s=mn) 253-376-3152  
-Salvation Army:  
-- [Puyallup Valley Corps Community Center](http://www.salvationarmypuyallup.org/) 253-841-1491  
-- [Tacoma Corps Community Center](http://www1.usw.salvationarmy.org/usw/www_usw_tacoma.nsf) 253-572-8452  
-[St. Francis House](http://www.saintfrancishouse.net) 253-848-3618  
-St Vincent De Paul:  
-- [Puyallup](https://www.facebook.com/pages/St-Vincent-De-Paul-Thrift-Stores/162876127074381) 253-770-0264  
-- [Tacoma](http://svdptacoma-com.doodlekit.com/home) 253-472-7334 or 253-301-2376  
-[Tacoma City Association of Colored Women’s Clubs](http://tacomacwc.org/) 253-272-9412  
-[Tacoma Goodwill](http://tacomagoodwill.org/):  
-- Puyallup 253-848-6620  
-- Tacoma 253-573-6500  
-[Tacoma Rescue Mission](http://www.rescuetacoma.com/) 253-383-4493  
-[The Crossing](http://www.destinycitychurch.org/page.php?id=88) 253-537-2001  
-[United Lutheran Church](https://www.facebook.com/UnitedLutheranTacoma) 253-475-3175  
+# CHILD DEVELOPMENT, SERVICES & PROGRAMS  
++ Achieve Pediatric OT 253-973-1181  
++ [Birth to Three Developmental Center](http://www.birthtothree.org) 253-874-5445  
++ C.C. Manning & Associates (Speech & Hearing) 253-460-5088  
++ [Center for Therapeutic Intervention](http://ctigigharbor.com/) - Gig Harbor 253-851-3874  
++ Family Resource Coordinators (birth - 3yrs) 253-798-3790 or 1-800-642-5769  
++[Family Support Centers (Tacoma Pierce County Health Department)](http://www.tpchd.org/health-wellness-1/pregnancy-parenting/support-parents/)  
+    + Bethel 253-683-6850  
+    + Eastside 253-627-7368  
+    + Hilltop 253-571-4933  
+    + Key Peninsula 253-884-5433  
+    + Lakewood 253-284-9060  
+    + McKinley 253-571-2380  
+    + Oakland-Madrona 253-798-4608  
+    + Orting 360-893-8500 or 1-888-352-8905  
+    + Parkland 253-798-6557  
+    + Puyallup 253-845-9177  
+    + Sumner 253-891-6535  
+    + White River 360-829-5883  
++[Good Samaritan’s Children’s Therapy Unit](http://www.multicare.org/goodsam/childrens-therapy-unit) (Puyallup): 253-697-5200  
++ [Harbor Children's Therapy (OT)](http://www.hctherapy.com/) 253-853-5155  
++ [Mary Bridge Children’s Health Center](http://www.marybridge.org) 253-403-1400  
++ Peninsula Pediatric Therapy 253-857-5437  
++ Puget Sound Therapy Services 253-383-2423  
++ [South Sound Outreach Services](http://www.southsoundoutreach.com/) 253-593-2111  
++ Special Dietary Needs TACS 253-272-8289  
++ St. Joseph's Speech & Language services 253-426-6763  
++ Tacoma Speech-Language Clinic: 253-472-6454  
+- - -
+# CLOTHING, FURNITURE & HOUSEWARES
++ Asbury Methodist Urban Ministries 253-472-4239  
++ [Bikers Against Statewide Hunger (BASH)](https://www.facebook.com/BASH) 253-531-9600  
++ [Care Net Parenting](http://carenetps.org/) (diapers, formula, low cost clothing, parenting classes):  
+    + Puyallup 253-770-8697  
+    + Tacoma 253-383-6073  
++ Eatonville Family Agency 360-832-6805  
++ God’s Closet (Puyallup) 253-845-1639  
++ Got Jesus Ministries 253-232-9988  
++ Lion of Judah Evangelistic Center (appointment only) 253-779-2449  
++ [Nativity House](http://www.nativityhouse.org/) 253-272-5266  
++ [New Jerusalem Feed and Clothing Bank](http://newjerusalemcogic.com/index.php?nid=89836&s=mn) 253-376-3152  
++ Salvation Army:  
+    + [Puyallup Valley Corps Community Center](http://www.salvationarmypuyallup.org/) 253-841-1491  
+    + [Tacoma Corps Community Center](http://www1.usw.salvationarmy.org/usw/www_usw_tacoma.nsf) 253-572-8452  
++ [St. Francis House](http://www.saintfrancishouse.net) 253-848-3618  
++ St Vincent De Paul:  
+    + [Puyallup](https://www.facebook.com/pages/St-Vincent-De-Paul-Thrift-Stores/162876127074381) 253-770-0264  
+    + [Tacoma](http://svdptacoma-com.doodlekit.com/home) 253-472-7334 or 253-301-2376  
++ [Tacoma City Association of Colored Women’s Clubs](http://tacomacwc.org/) 253-272-9412  
++ [Tacoma Goodwill](http://tacomagoodwill.org/):  
+    + Puyallup 253-848-6620  
+    + Tacoma 253-573-6500  
++ [Tacoma Rescue Mission](http://www.rescuetacoma.com/) 253-383-4493  
++ [The Crossing](http://www.destinycitychurch.org/page.php?id=88) 253-537-2001  
++ [United Lutheran Church](https://www.facebook.com/UnitedLutheranTacoma) 253-475-3175  
 
 ## DOCUMENT REPLACEMENT, SCHOOL SUPPLIES, QUALITY OF LIFE
 [Make A Wish Foundation of Alaska & Washington](http://www.makeawishwa.org/) 1-800-304-9474  
