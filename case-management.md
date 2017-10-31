@@ -1,14 +1,15 @@
-+ [DSHS](http://www.dshs.wa.gov/) Community Services Offices (CSO) 1-877-501-2233  
++ #[DSHS](http://www.dshs.wa.gov/) Community Services Offices (CSO) 1-877-501-2233  
     + Lakewood, 5712 Main Street SW, Lakewood 98499  
     + Pierce North, 1949 S State St, 1st Floor, Tacoma 98405  
     + Pierce South, 1301 E 72nd St, Tacoma, 98404  
     + Puyallup Valley, 201 West Main St, Puyallup, 98371  
-+ [DSHS Aging & Disabilities](http://www.aasa.dshs.wa.gov/) 1-800-442-5129  
-+ [DSHS Division of Developmental Disabilities](http://www.dshs.wa.gov/ddd/) 253-404-6500 or 1-800-248-0949  
-+ [DSHS Division Of Vocational Rehabilitation](http://www.dshs.wa.gov/dvr/):  
-    + [Puyallup](http://www.dshs.wa.gov/dvr/ContactUs/puyallup.aspx) 253-445-7260 or 1-800-548-1406 Voice/TTY  
-    + [Tacoma](http://www.dshs.wa.gov/dvr/ContactUs/tacoma.aspx) 253-983-6500 or 1-800-548-1406 Voice/TTY  
-+ **[Homeless Youth in School:](http://www.k12.wa.us/HomelessEd/pubdocs/HomelessLiaisonContactList.pdf)**  
+    + [DSHS Aging & Disabilities](http://www.aasa.dshs.wa.gov/) 1-800-442-5129  
+    + [DSHS Division of Developmental Disabilities](http://www.dshs.wa.gov/ddd/) 253-404-6500 or 1-800-248-0949  
+    + [DSHS Division Of Vocational Rehabilitation](http://www.dshs.wa.gov/dvr/):  
+        + [Puyallup](http://www.dshs.wa.gov/dvr/ContactUs/puyallup.aspx) 253-445-7260 or 1-800-548-1406 Voice/TTY  
+        + [Tacoma](http://www.dshs.wa.gov/dvr/ContactUs/tacoma.aspx) 253-983-6500 or 1-800-548-1406 Voice/TTY  
+
++ #[Homeless Youth in School:](http://www.k12.wa.us/HomelessEd/pubdocs/HomelessLiaisonContactList.pdf) 
     + [Bethel School District](http://www.bethelsd.org/family/homeless_assistance) 253-683-6017 or 253-683-6052  
     + [Carbonado School District](http://www.carbonado.k12.wa.us/) 360-829-0121  
     + [Chief Leschi Schools](http://http://www.leschischools.org/) 253-445-5006  
