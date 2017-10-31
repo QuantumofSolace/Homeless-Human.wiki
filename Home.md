@@ -1,6 +1,9 @@
-### **Community Resources for Pierce County, Washington - Compiled by [4People.org](http://4people.org)**
+# Homeless Human
+_ Services to get back home. _
 
-**CRISIS**  
+** Dial 2-1-1 from any phone in Washington and you will be connected to a comprehensive information and referral service for housing and other needs. You can also visit [2-1-1 on the web](www.win211.org). **
+
+## CRISIS  
 _For emergency dial 911, or from cell phone 112_  
 [Crisis Line](https://www.optumhealthpiercersn.com) 1-800-576-7764 or 1-866-353-7180 TTD  
 [Crisis Text/SMS Line](https://crisistextline.org) Text HOME to 741741
@@ -21,7 +24,7 @@ Emergency/Disaster Management
 [Sexual Assault Center of Pierce County](http://www.sexualassaultcenter.com) 1-800-756-7273 or 253-474-7273  
 [United Way of Pierce County Help Line](http://www.uwpc.org/FindHelp.htm) 1-877-211-WASH (9274) or 211  
 
-**CASE MANAGEMENT**  
+## CASE MANAGEMENT  
 [DSHS](http://www.dshs.wa.gov/) Community Services Offices (CSO) 1-877-501-2233  
 - Lakewood, 5712 Main Street SW, Lakewood 98499  
 - Pierce North, 1949 S State St, 1st Floor, Tacoma 98405  
@@ -52,7 +55,7 @@ Emergency/Disaster Management
 [Gateways for Youth and Families](http://www.gatewaysforyouth.org/) 253-383-4361  
 [Metropolitan Development Council (MDC)](http://www.mdc-tacoma.org/) (Homeless) 253-383-3921  
 [New Connections](http://www.nctacoma.org/) (Offender Re-entry) 253-617-1405  
-**[Offenders Employment Resources](http://www.wa.gov/esd/oes/)**  
+## [Offenders Employment Resources](http://www.wa.gov/esd/oes/)
 - Bates Technical College (Tacoma) 253-680-7240  
 - Clover Park Technical College (Lakewood) 253-583-8947  
 - Department of Corrections (DOC - Tacoma) 253-680-2698  
@@ -86,7 +89,7 @@ Salvation Army
 Transitional Housing, Operating & Rent assistance 253-798-6912  
 [Veterans Independent Enterprises](http://www.veteransworkshop.org/) 253-922-5650  
 
-**CHILD CARE OR RESPITE CARE**  
+## CHILD CARE OR RESPITE CARE
 [Ashley House](http://www.ashleyhousekids.com/) (respite & care for medically fragile children) 360-825-6525 or 253-925-9220  
 Child care resource & referral 253-591-2025  
 [Excelcare](http://www.excelcare.net/) (nanny service) 253-565-8252  
@@ -95,7 +98,7 @@ Tacoma-Pierce County Child Care Referral & Resource Line 253-591-2025
 United Cerebral Palsy Respitality Program (paid babysitter, hotel, dinner) 253-565-1463  
 [YMCA Child Care](http://www.ymcapkc.org/ymca-child-care/) 253-534-7840  
 
-**CHILD DEVELOPMENT, SERVICES & PROGRAMS**  
+## CHILD DEVELOPMENT, SERVICES & PROGRAMS  
 Achieve Pediatric OT 253-973-1181  
 [Birth to Three Developmental Center](http://www.birthtothree.org) 253-874-5445  
 C.C. Manning & Associates (Speech & Hearing) 253-460-5088  
@@ -124,7 +127,7 @@ Special Dietary Needs TACS 253-272-8289
 St. Joseph's Speech & Language services 253-426-6763  
 Tacoma Speech-Language Clinic: 253-472-6454  
 
-**CLOTHING, FURNITURE & HOUSEWARES**  
+## CLOTHING, FURNITURE & HOUSEWARES
 Asbury Methodist Urban Ministries 253-472-4239  
 [Bikers Against Statewide Hunger (BASH)](https://www.facebook.com/BASH) 253-531-9600  
 [Care Net Parenting](http://carenetps.org/) (diapers, formula, low cost clothing, parenting classes):  
@@ -151,7 +154,7 @@ St Vincent De Paul:
 [The Crossing](http://www.destinycitychurch.org/page.php?id=88) 253-537-2001  
 [United Lutheran Church](https://www.facebook.com/UnitedLutheranTacoma) 253-475-3175  
 
-**DOCUMENT REPLACEMENT, SCHOOL SUPPLIES, QUALITY OF LIFE**  
+## DOCUMENT REPLACEMENT, SCHOOL SUPPLIES, QUALITY OF LIFE
 [Make A Wish Foundation of Alaska & Washington](http://www.makeawishwa.org/) 1-800-304-9474  
 [Pierce County Community Action Programs](http://www.co.pierce.wa.us/pc/Abtus/ourorg/comsvcs/CoAction/html/CommAction.htm) 253-798-7240 or 1-800-562-0336  
 Salvation Army:  
@@ -163,7 +166,7 @@ St Vincent De Paul:
 - [Tacoma](http://svdptacoma-com.doodlekit.com/home) 253-472-7334 or 253-301-2376  
 [Vital Records Tacoma-Pierce Health Department](http://www.tpchd.org/records-permits/birth-death-records/) (birth certificates) 253-798-6413  
 
-**EDUCATION: SCHOOL DISTRICTS, SPECIAL ED**  
+## EDUCATION: SCHOOL DISTRICTS, SPECIAL ED
 [Bethel School District](http://www.bethelsd.org/) 253-683-6000  
 [Bethel School District Special Services](http://www.bethelsd.org/programs/special_services) 253-683-6926  
 [Carbonado School District](http://www.carbonado.k12.wa.us/) 360-829-0121  
@@ -198,15 +201,15 @@ St Vincent De Paul:
 _Transitional Center (homeless families w/ children) 253-571-1875 or 253-571-1898_  
 _[Tutor Hunt](http://www.tutorhunt.com/)<a></a>_<a>  
 
-**EDUCATION: Early Learning, Head Start**  
-</a>[Pierce County Community Action Program - ECEAP & Head Start](http://www.co.pierce.wa.us/pc/Abtus/ourorg/comsvcs/CoAction/html/eceap.htm) 253-798-7379 or 1-800-562-0336  
+## EDUCATION: Early Learning, Head Start
+[Pierce County Community Action Program - ECEAP & Head Start](http://www.co.pierce.wa.us/pc/Abtus/ourorg/comsvcs/CoAction/html/eceap.htm) 253-798-7379 or 1-800-562-0336  
 [Tacoma Early Learning & Head Start](http://www.tacoma.k12.wa.us/information/departments/earlylearning/Pages/default.aspx)  
 - ECEAP (Early Childhood Education & Assistance Program) 253-571-1870  
 - Head Start 253-571-1948  
 - Special Education Preschool 253-571-1047  
 - Title 1 Preschool 253-571-1111  
 
-**EDUCATION: Colleges, Trade and Technical Schools**  
+## EDUCATION: Colleges, Trade and Technical Schools 
 [Alexandar Massage School](http://alexandarschoolofnatu.homestead.com) 1-877-472-1142  
 [Bartending Academy of Tacoma](http://www.tacomabaracademy.com/) 253-474-0330  
 [Bates Technical College](http://www.bates.ctc.edu/)  
