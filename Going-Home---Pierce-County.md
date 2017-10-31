@@ -1,5 +1,8 @@
 ## Associated Ministries
 + [Access Point 4 Housing](https://associatedministries.org/access-point-for-housing/) coordinates with a number of other services, and should usually be your first call, at (253) 682-3401.
+_From the site_:
+    > As part of the strategic plan to end homelessness in Pierce County and to design a “best practice” model to serve homeless households, Associated Ministries, in partnership with Catholic Community Services, Greater Lakes Mental Health Care and Comprehensive Life Resources, has contracted with Pierce County to provide coordinated entry for homeless households.
+    > As part of Coordinated Entry, a Coordinated Entry Specialist will work one-on-one with individuals to enable stability. Services will include, but are not limited to, referrals to housing programs or independent housing and assistance/referrals in securing benefits. For rental assistance please call 211.
 
 ## Catholic Community Services
 + [Shelters and Homeless Services](http://ccsww.org/get-help/shelter-homeless-services/)
