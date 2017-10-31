@@ -54,6 +54,72 @@ _Crisis Text Line - Text HOME to 741741_
 + St. Joseph's Speech & Language services 253-426-6763  
 + Tacoma Speech-Language Clinic: 253-472-6454  
 - - -
+
+
+
+##Housing Resources
+
+
+[Low Interest Home Loans and Down Payment Programs](http://www.wshfc.org/)
+
+
+[Washington Low Income Housing Alliance](http://wliha.org/resources/find-affordable-housing) County resource directory for those who are homeless or at risk.
+
+
+[Habitat for Humanity](https://www.habitat.org/housing-help/apply) Online search tool available to connect with local Habitat affiliate serving your area.
+
+
+[State Veterans Homes](http://www.dva.wa.gov/veteran-homes/veterans-homes) Long-term care services for Veterans.
+
+
+[Pierce County Coordinated Entry](https://www.co.pierce.wa.us/4809/Coordinated-Entry) Centralized intake and referral system for Pierce County housing assistance.
+
+
+[HousingSearchNW.org](http://www.housingsearchnw.org/index.html) A free service to list and find affordable housing across the state of Washington.
+
+
+[Salvation Army](http://salvationarmyusa.org/usn/) Emergency Shelter Services
+
+
+[Homeless and Prevention Assistance Consolidated Homeless Grant Provider Directory](http://www.commerce.wa.gov/serving-communities/homelessness/consolidated-homeless-grant/)  List of State-wide agencies which can refer you to local non-profit organizations or can provide emergency assistance help (rent/utility) for households at risk of becoming homeless or are experiencing homelessness.
+
+
+[The REACH Center](http://reachtacoma.org/) Support youth ages 16-24 for education, work opportunities, housing, and peer mentoring in Pierce County.
+
+
+[Foreclosure Prevention and Help](http://www.dfi.wa.gov/homeownership/foreclosure) Provides information and resources about alternatives to foreclosure.
+
+
+[Adults and Family Coordinated Entry Sites](https://deptofcommerce.app.box.com/s/8nt4mgmr3izkj9juizisji9w6igdgjd6) Contact the entry site in your county to apply for housing assistance for homeless individuals and families.
+
+##Emergency Shelters
+
+
+[211 - Washington Information Network](http://win211.org/) Search by zip code for resources in your neighborhood.
+
+##Utility Resources
+
+
+[Low Income Home Energy Assistance Program](http://www.commerce.wa.gov/growing-the-economy/energy/low-income-home-energy-assistance/)
+
+
+[Low Cost Home Internet and Laptops](http://washingtonaccessfund.org/low-cost-computers/) Low cost internet access and Subsidized computer equipment for qualified families.
+
+
+[Utility Discount Programs or Utility Assistance Programs (UDP)](http://www.seattle.gov/humanservices/benefits/udp.htm)(UDP) Reduces the Seattle City Light electric bills by 60% and Seattle Public Utilities (water, sewer and garbage) charge by 50% for eligible customers.
+
+
+[SafeLink Wireless](https://www.safelinkwireless.com/Enrollment/Safelink/en/NewPublic/index.html) Free cell phone and minutes for qualified customers such as recipients of Basic Food, TANF, SSI, LIHEAP, or Refugee Assistance.
+
+
+[Telecommunication Equipment Distribution Program](https://www.dshs.wa.gov/node/6310) A program that provides telephone equipment to Washington residents who are deaf, hard of hearing, late-deafened, deaf-blind or who have speech disabilities so they may access and use the telephone independently.
+
+
+[211 - Washington Information Network](http://win211.org/) Search by zip code for resources in your neighborhood.
+
+
+[Telecommunications Relay Services](https://www.dshs.wa.gov/altsa/odhh/telecommunication-relay-services) A free service that provides full telephone accessibility to people who are deaf, hard of hearing, deaf-blind, or have a speech disability.  Simply dial 7-1-1 to connect with a relay operator.
+
 # CLOTHING, FURNITURE & HOUSEWARES
 + Asbury Methodist Urban Ministries 253-472-4239  
 + [Bikers Against Statewide Hunger (BASH)](https://www.facebook.com/BASH) 253-531-9600  
