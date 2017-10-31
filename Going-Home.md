@@ -1,5 +1,10 @@
 ## Associated Ministries
-+ [Housing](https://associatedministries.org/access-point-for-housing/)
++ [Access Point for Housing Coordinated Entry](https://associatedministries.org/access-point-for-housing/)
+
+## Department of Commerce
++ [Foreclosure Fairness]http://www.commerce.wa.gov/building-infrastructure/housing/foreclosure-fairness/)
++ [Low-Income Home Energy Assistance Program](http://www.commerce.wa.gov/growing-the-economy/energy/low-income-home-energy-assistance/)
+    + [LHEAP Eligibility (PDF)](http://www.commerce.wa.gov/wp-content/uploads/2017/09/CEO-LIHEAP-Eligibility-Guidelines-2018.pdf)
 
 ## Washington State Housing Finance Commission
 + [Home Buyer's Education](http://www.wshfc.org/buyers/education.htm)
