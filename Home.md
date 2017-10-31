@@ -1,6 +1,9 @@
 # Pierce County Resources
 **Dial 2-1-1 from any phone in Washington and you will be connected to a comprehensive information and referral service for housing and other needs. You can also visit [2-1-1 on the web](www.win211.org).** (Support for other states soon.)
 
+## General
+[Help When You Need It](http://helpwhenyouneedit.org/)
+
 ## [Housing](Going-Home---Pierce-County)
 ## [Crisis Help](crisis)
 _For emergency dial 911, or from cell phone 112_
