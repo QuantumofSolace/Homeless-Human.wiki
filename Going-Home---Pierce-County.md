@@ -1,17 +1,26 @@
 ## Associated Ministries
 + [Access Point 4 Housing](https://associatedministries.org/access-point-for-housing/) coordinates with a number of other services, and should usually be your first call, at (253) 682-3401.
-_From the site_:
+
     > As part of the strategic plan to end homelessness in Pierce County and to design a “best practice” model to serve homeless households, Associated Ministries, in partnership with Catholic Community Services, Greater Lakes Mental Health Care and Comprehensive Life Resources, has contracted with Pierce County to provide coordinated entry for homeless households.
     > As part of Coordinated Entry, a Coordinated Entry Specialist will work one-on-one with individuals to enable stability. Services will include, but are not limited to, referrals to housing programs or independent housing and assistance/referrals in securing benefits. For rental assistance please call 211.
 
+## REACH Tacoma
+> The REACH Center to support finding a home and employment that will allow you to be self-sufficient. REACH  provides individualized case management support for youth ages 13-24 who are dealing with homelessness.
+The REACH Center welcomes walk-ins from anyone ages 16-24.  Visit us during our business hours, listed below, to connect with people and resources that can help you advance your education, career, and life goals.
++ Location
+    + The REACH Center 714 South 27th Street, First Floor Tacoma, WA 98409
++ Phone
+    + 253.573.6590
++ Hours of Operation
+    + Monday-Thursday: 9 a.m. – 5 p.m.
+    + Friday: 9 a.m. – 4 p.m.
+
 ## Habitat for Humanity
-_From the site_:
-    > Habitat’s path to homeownership is an important and in-depth process, requiring hard work, time and dedication. But this helps to ensure the long-term success of Habitat homeowners.
+> Habitat’s path to homeownership is an important and in-depth process, requiring hard work, time and dedication. But this helps to ensure the long-term success of Habitat homeowners.
 + [How to apply](https://www.habitat.org/housing-help/apply)
 
 ## Department of Veteran's Affairs
-_Veterans Homes_:
-    > The Washington State Department of Veterans Affairs serves veterans in three Veterans Homes, where veterans are treated with the dignity and respect they deserve in settings that provide a sense of belonging unique to veterans.
+> The Washington State Department of Veterans Affairs serves veterans in three Veterans Homes, where veterans are treated with the dignity and respect they deserve in settings that provide a sense of belonging unique to veterans.
 Call the admissions team at 1-877-838-7787 to arrange for a tour.
 
 ## [Project Homeless Connect](http://www.pchomelessconnect.org/) 253-591-5070 
